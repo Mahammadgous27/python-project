@@ -1,0 +1,9 @@
+
+---
+
+#### 6. `models/spam_model.pkl`  
+👉 Generated automatically after training (`whatsapp_spam_detection.py` saves it).  
+
+---
+
+Would you like me to also create a **longer README.md with screenshots and usage steps** (GitHub professional style), or just keep it **short & simple** for now?

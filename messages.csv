@@ -1,0 +1,5 @@
+text,url,file_ext,mime_type,file_size,label
+"You won a lottery!","http://malicious-site.com/phish",".pdf","application/pdf",23456,1
+"Meeting notes attached.",,".jpg","image/jpeg",10234,0
+"Please open the invoice.","https://safe-site.com",".pdf","application/pdf",54321,1
+"Here is the photo from today.",,".png","image/png",11234,0
